@@ -1,0 +1,6 @@
+{
+  "name": "YatraAI - AI Pilgrimage & Spiritual Travel Platform",
+  "description": "Discover sacred destinations, plan personalized pilgrimages, find temples, build day-by-day itineraries, estimate travel costs, and travel with an AI companion.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
